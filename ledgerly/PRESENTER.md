@@ -27,7 +27,7 @@ A public project on that team is valid. `stage-linear` does not refuse it or for
 
 ## Start the app
 
-Run `start-ledgerly`. The skill starts the server on port 43173, seeds only when the database is empty, opens the app, and opens the Runbooks canvas.
+Run `start-ledgerly`. The skill starts the server on port 43173, seeds only when the database is empty, and opens the app. It writes the Runbooks canvas file and leaves that canvas closed.
 
 Do not use `start-ledgerly` as a substitute for preflight.
 

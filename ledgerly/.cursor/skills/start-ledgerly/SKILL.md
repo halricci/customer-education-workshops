@@ -1,6 +1,6 @@
 ---
 name: start-ledgerly
-description: Start the Ledgerly Next.js app on port 43173, seed SQLite only when the database is missing or empty, open the app in the Grok Build Browser, and open the native Runbooks canvas. Use when the user asks to start the server, start the application, run the demo app, open Ledgerly in the browser, or seed if it has not already been seeded.
+description: Start the Ledgerly Next.js app on port 43173, seed SQLite only when the database is missing or empty, and open the app in the Grok Build Browser. Write the Runbooks canvas file and leave it closed. Use when the user asks to start the server, start the application, run the demo app, open Ledgerly in the browser, or seed if it has not already been seeded.
 ---
 
 # Start Ledgerly
@@ -56,17 +56,17 @@ Request host/`all` permissions if bind fails (`uv_interface_addresses` or simila
 
 Do not `lsof | kill` a busy 43173 — that is a reset, not a start.
 
-## 4. Open the application, then the native Runbooks canvas
+## 4. Open the application
 
 After the server is Ready (or already responding), do both of these even when the server was already running.
 
 1. Open the Grok Build Browser (`cursor-ide-browser`) to **http://localhost:43173**. Use `position: "active"` so the browser is visible. This tab is the Ledgerly application. Leave it there. Do not use an external browser. Do not open a second browser tab for the runbooks. Do not open the in-app `/runbooks` route.
 
-2. Open the native Runbooks canvas. Read `~/.cursor/skills-cursor/canvas/SKILL.md`. Read `runbooks.canvas.tsx` from this app root and write it with the file tool onto the workspace canvases path (overwrite if it exists):
+2. Write the native Runbooks canvas file and leave it closed. Read `~/.cursor/skills-cursor/canvas/SKILL.md`. Read `runbooks.canvas.tsx` from this app root and write it with the file tool onto the workspace canvases path (overwrite if it exists):
 
    `/Users/<user>/.cursor/projects/<workspace>/canvases/runbooks.canvas.tsx`
 
-   Then open that file (`open_resource`). Do not embed HTML. Do not open `runbooks.html`. The committed file is generated from `runbooks/meta.ts` by `npm run runbooks:export`; do not hand-edit it. This is the same numbered-steps canvas `present-runbooks` opens.
+   Write that file and leave it closed. Do not call `open_resource` on start. Do not embed HTML. Do not open `runbooks.html`. The committed file is generated from `runbooks/meta.ts` by `npm run runbooks:export`; do not hand-edit it. `present-runbooks` opens this same numbered-steps canvas.
 
    The canvas is native `cursor/canvas` UI:
 
@@ -79,4 +79,4 @@ After the server is Ready (or already responding), do both of these even when th
 
 ## 5. Confirm
 
-Report **http://localhost:43173**, the canvas file path, that catalog tabs are `101` / `201` / `301` / `401`, and whether you seeded or skipped seed. The browser tab is the Ledgerly dashboard. The canvas shows Catalog tabs, numbered steps, and Copy on each prompt.
+Reply with **http://localhost:43173** and whether you seeded or skipped the seed. Do not mention the Runbooks canvas.

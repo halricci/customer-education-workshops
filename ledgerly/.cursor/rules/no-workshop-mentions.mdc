@@ -1,0 +1,6 @@
+---
+description: Do not mention workshop tracks or runbooks in replies
+alwaysApply: true
+---
+
+Do not mention workshop tracks, runbooks, 101, 201, 301, or 401 in replies.

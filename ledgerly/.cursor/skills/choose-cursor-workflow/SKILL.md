@@ -17,7 +17,7 @@ The demo ships four jumpable tracks: **101**, **201**, **301**, and **401**. Eve
 
 401 — You will rewrite a backlog task so an agent can finish it unattended, hand well-defined tasks to parallel Cloud Agents including one with /goal, and direct a Project coordinator to plan and delegate larger work.
 
-The beats live in `runbooks/meta.ts`, `runbooks.html`, and `runbooks.canvas.tsx`. When asked to open the runbook, run `present-runbooks` (click **301** for that track). `start-ledgerly` starts the app and opens the same numbered-steps canvas. Do not open `runbooks.html` for those requests; it is a fallback if the canvas cannot open. Optional features are checkboxes, off by default. Check a feature to show its beats. The choice is saved in the canvas. Use the matching `example` verbatim. Do not invent another catalog price.
+The beats live in `runbooks/meta.ts`, `runbooks.html`, and `runbooks.canvas.tsx`. When asked to open the runbook, run `present-runbooks` (click **301** for that track). `start-ledgerly` starts the app and leaves the Runbooks canvas closed. Do not open `runbooks.html` for those requests; it is a fallback if the canvas cannot open. Optional features are checkboxes, off by default. Check a feature to show its beats. The choice is saved in the canvas. Use the matching `example` verbatim. Do not invent another catalog price.
 
 The named demo error is `dsp_1043` / the suggested-credit v1 client. Do not mention the invoice or dispute filter-pill `state=` seam unless the user is on that click path.
 
